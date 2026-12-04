@@ -1,20 +1,19 @@
 package dev.lpsmods.morehoney.item;
 
-import com.legopitstop.morefood.registry.MoreFoodItems;
-import net.minecraft.component.type.FoodComponent;
+import net.minecraft.world.food.FoodProperties;
 
 public class MoreHoneyFoodComponents {
-    // BEETROOT_SOUP
-    public static final FoodComponent HONEY_LEMON_TEA = new FoodComponent.Builder().nutrition(6).saturationModifier(0.6F).usingConvertsTo(MoreFoodItems.HOT_BEVERAGE_CUP).build();
+    // Vanilla
+    public static final FoodProperties HONEY_COOKED_BEEF = new FoodProperties.Builder().nutrition(4).saturationModifier(1.2F).build();
+    public static final FoodProperties HONEY_COOKED_CHICKEN = new FoodProperties.Builder().nutrition(4).saturationModifier(1.2F).build();
+    public static final FoodProperties HONEY_COOKED_MUTTON = new FoodProperties.Builder().nutrition(4).saturationModifier(1.2F).build();
+    public static final FoodProperties HONEY_COOKED_PORKCHOP = new FoodProperties.Builder().nutrition(4).saturationModifier(1.2F).build();
+    public static final FoodProperties HONEY_COOKIE = new FoodProperties.Builder().nutrition(4).saturationModifier(1.2F).build();
 
-    // GOLDEN_APPLE
-    public static final FoodComponent HONEY_COOKED_BEEF = new FoodComponent.Builder().nutrition(4).saturationModifier(1.2F).build();
-    public static final FoodComponent HONEY_COOKED_CHICKEN = new FoodComponent.Builder().nutrition(4).saturationModifier(1.2F).build();
-    public static final FoodComponent HONEY_COOKED_MUTTON = new FoodComponent.Builder().nutrition(4).saturationModifier(1.2F).build();
-    public static final FoodComponent HONEY_COOKED_PORKCHOP = new FoodComponent.Builder().nutrition(4).saturationModifier(1.2F).build();
-    public static final FoodComponent HONEY_COOKIE = new FoodComponent.Builder().nutrition(4).saturationModifier(1.2F).build();
-    public static final FoodComponent HONEY_PANCAKES = new FoodComponent.Builder().nutrition(4).saturationModifier(1.2F).build();
-    public static final FoodComponent HONEY_SANDWICH = new FoodComponent.Builder().nutrition(4).saturationModifier(1.2F).build();
-    public static final FoodComponent HONEY_TOASTIE = new FoodComponent.Builder().nutrition(4).saturationModifier(1.2F).build();
-    public static final FoodComponent HONEY_WAFFLE = new FoodComponent.Builder().nutrition(4).saturationModifier(1.2F).build();
+    // Lot's More Food
+//    public static final FoodProperties HONEY_LEMON_TEA = new FoodProperties.Builder().nutrition(6).saturationModifier(0.6F).usingConvertsTo(MoreFoodItems.HOT_BEVERAGE_CUP).build();
+//    public static final FoodProperties HONEY_PANCAKES = new FoodProperties.Builder().nutrition(4).saturationModifier(1.2F).build();
+//    public static final FoodProperties HONEY_SANDWICH = new FoodProperties.Builder().nutrition(4).saturationModifier(1.2F).build();
+//    public static final FoodProperties HONEY_TOASTIE = new FoodProperties.Builder().nutrition(4).saturationModifier(1.2F).build();
+//    public static final FoodProperties HONEY_WAFFLE = new FoodProperties.Builder().nutrition(4).saturationModifier(1.2F).build();
 }

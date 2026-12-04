@@ -11,16 +11,8 @@ Ever thought that Minecraft needed more honey food? Then this is your mod! This 
 
 | Key       | Value        |
 | --------- |--------------|
-| namespace | `morehoney`  |
+| namespace | `lpsm_mh`    |
 | slug      | `more-honey` |
-
-## Loaders
-
-- Bedrock
-- Data Pack
-- Fabric
-- Forge
-- NeoForge
 
 ## LINKS
 

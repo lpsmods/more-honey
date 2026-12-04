@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "lpsm_mh:block/honey_press_bottom",
+    "east": "lpsm_mh:block/honey_press_side",
+    "north": "lpsm_mh:block/honey_press_front",
+    "south": "lpsm_mh:block/honey_press_side",
+    "up": "lpsm_mh:block/honey_press_top",
+    "west": "lpsm_mh:block/honey_press_front",
+    "particle": "#north"
+  }
+}
